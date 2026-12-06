@@ -3,7 +3,7 @@
 <img width="275" height="189" alt="Screenshot From 2026-09-01 19-19-50" src="https://github.com/user-attachments/assets/56eab1d6-d073-4e60-b855-5143ecb44f94" />
 
 
-Made by Deadcode (vlogix or DeadIV)
+Made by Mark Richard
 
 DEADHASH is an educational password hashing and file encryption project written in C.
 
@@ -1031,17 +1031,6 @@ Future educational improvements may include:
 * Security review
 
 ---
-
-# Final Note
-
-DEADHASH is primarily a project for learning.
-
-The most important lesson is not:
-
-> "I created my own encryption algorithm."
-
-The important lesson is understanding why cryptography is difficult, why seemingly strong algorithms can contain subtle weaknesses, and why real security software relies on algorithms that have been publicly analyzed and reviewed.
-
 ```
 
 This README is appropriate for the **current educational implementation** and is intentionally honest about the fact that the custom crypto isn't production-safe. If you later replace the custom encryption with Argon2id + XChaCha20-Poly1305, the security sections should be updated accordingly.
